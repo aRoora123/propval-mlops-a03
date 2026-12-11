@@ -1,0 +1,8 @@
+{
+  "r2": 0.8439,
+  "mae": 0.309,
+  "rmse": 0.4608,
+  "model_version": "1.1.0",
+  "model_family": "hist_gb",
+  "promotion_timestamp": "2026-12-07T19:43:51.961762+00:00"
+}
